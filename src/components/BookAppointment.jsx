@@ -48,9 +48,9 @@ export default function BookAppointment() {
               </div>
 
               <a
-                href="#book"
-                
-                
+                href="https://calendly.com/aryanbhatia0111/dr-rahul-consultation"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 bg-white text-blue-700 hover:bg-blue-50 font-bold text-lg px-8 py-4 rounded-full transition-all duration-200 shadow-lg hover:shadow-xl"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
